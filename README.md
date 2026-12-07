@@ -1,14 +1,13 @@
 # PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding
 
-**Qiushi Lyu<sup>1</sup>, Qianlan Yang<sup>1</sup>, Ziqi Pang<sup>1</sup>, Dongxu Li<sup>2</sup>, Wentao Wu<sup>2</sup>, Zhe Gan<sup>2</sup>, Yu-Xiong Wang<sup>1</sup>, Liang-Yan Gui<sup>1</sup>**
+**Qiushi Lyu<sup>1</sup>, Qianlan Yang<sup>1</sup>, Ziqi Pang<sup>1</sup>, Dongxu Li<sup>2</sup>, Wentao Wu<sup>2</sup>, Aleksei Timofeev<sup>2</sup>, Zhe Gan<sup>2</sup>, Yu-Xiong Wang<sup>1</sup>, Liang-Yan Gui<sup>1</sup>**
 
 <sup>1</sup>University of Illinois Urbana-Champaign &nbsp; <sup>2</sup>Apple
 
 <p align="center">
   <img src="https://img.shields.io/badge/NeurIPS-2026-6f42c1?style=flat" alt="NeurIPS 2026">
   &nbsp;
-  <!-- TODO: replace #TODO with the arXiv link -->
-  <a href="#TODO"><img src="https://img.shields.io/badge/Paper-arXiv-B31B1B?style=flat&logo=arxiv&logoColor=white" alt="Paper"></a>
+  <a href="https://arxiv.org/abs/2612.07981"><img src="https://img.shields.io/badge/Paper-arXiv-B31B1B?style=flat&logo=arxiv&logoColor=white" alt="Paper"></a>
   &nbsp;
   <a href="https://alfredlyu.github.io/PIVOT/"><img src="https://img.shields.io/badge/Project-Page-1f72ff?style=flat&logo=googlechrome&logoColor=white" alt="Project Page"></a>
 </p>
@@ -200,7 +199,7 @@ See the paper for the full tables, ablations, and OVO-Bench / StreamingBench res
 @inproceedings{lyu2026pivot,
   title     = {{PIVOT}: A Unified Agentic Framework for Streaming Long-Video Understanding},
   author    = {Lyu, Qiushi and Yang, Qianlan and Pang, Ziqi and Li, Dongxu and Wu, Wentao and
-               Gan, Zhe and Wang, Yu-Xiong and Gui, Liang-Yan},
+               Timofeev, Aleksei and Gan, Zhe and Wang, Yu-Xiong and Gui, Liang-Yan},
   booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
   year      = {2026}
 }
