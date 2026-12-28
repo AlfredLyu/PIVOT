@@ -10,6 +10,8 @@
   <a href="https://arxiv.org/abs/2612.07981"><img src="https://img.shields.io/badge/Paper-arXiv-B31B1B?style=flat&logo=arxiv&logoColor=white" alt="Paper"></a>
   &nbsp;
   <a href="https://alfredlyu.github.io/PIVOT/"><img src="https://img.shields.io/badge/Project-Page-1f72ff?style=flat&logo=googlechrome&logoColor=white" alt="Project Page"></a>
+  &nbsp;
+  <a href="https://huggingface.co/datasets/lqs2015/LVBench-Ref2Stream"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Dataset-LVBench--Ref2Stream-FFD21E?style=flat" alt="Hugging Face Dataset"></a>
 </p>
 
 ---
@@ -92,7 +94,15 @@ The open-source MLLM baselines additionally need `torch`, `torchvision`, `transf
 
 ### LVBench-Ref2Stream
 
-The question/annotation files ship with this repo in `benchmarks/lvbench_ref2stream/data/`.
+The question/annotation files ship with this repo in `benchmarks/lvbench_ref2stream/data/` and are also
+available on the Hugging Face Hub as
+[`lqs2015/LVBench-Ref2Stream`](https://huggingface.co/datasets/lqs2015/LVBench-Ref2Stream):
+
+```python
+from datasets import load_dataset
+ds = load_dataset("lqs2015/LVBench-Ref2Stream", split="test")  # 977 questions
+```
+
 Videos must be obtained from [LVBench](https://github.com/THUDM/LVBench) (subject to its license).
 
 1. Download the LVBench videos and name them by the 8-digit `video_id` used in our annotations
